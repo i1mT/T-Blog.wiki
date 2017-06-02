@@ -1,10 +1,12 @@
 Welcome to the T-Blog wiki!
+![博客首页](http://i4.buimg.com/4899/f52e108f18befc7e.png)
 ## 介绍
 这是一个轻量级的个人博客系统，整个系统只有8M。
 
 在我以前用其他博客系统的时候，我就想，一个程序员的博客后台怎么能和别人一样呢？
 
 所以它诞生了，T-Blog的后台操作都是用shell命令来完成的，岂不是很酷？
+![Shell命令行管理后台](http://i4.buimg.com/4899/3ef892d4321fd62b.png)
 
 ## T-Blog的特别之处
 除此之外，作为程序员，写博客是一定会用Markdown语句的，所以T-Blog也必须要支持Markdown语法。
